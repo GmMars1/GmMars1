@@ -1,6 +1,6 @@
-# Tony Anglin — GmMars Solutions
+# GmMars Solutions
 
-I build and security-test AI agent systems: evidence-gated retrieval pipelines, deterministic policy harnesses, and scanners that probe LLM agents the way attackers do. PhD candidate in Cybersecurity at UCCS (Xu Lab — LLM adversarial robustness, in progress). Based in Southwest Michigan.
+GmMars Solutions builds and security-tests AI agent systems: evidence-gated retrieval pipelines, deterministic policy harnesses, and scanners that probe LLM agents the way attackers do. Based in Southwest Michigan.
 
 **How to read this page:** every claim below is separated into *built & tested*, *measured*, and *designed*, and labeled by how it's known — **Verified** (checked directly, date given), **On record** (receipts on file from the dated session), or **Repo-stated** (the repository's own figures). Anything that couldn't be labeled was cut, not softened.
 
