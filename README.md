@@ -16,15 +16,16 @@ Python is my primary language. I build automation tools, API integrations, and d
 - **Retrieval and automation:** build workflows that make results easy to check.
 - **Defensive AI:** test what agents can and cannot do using synthetic inputs.
 
-## `> run` · Try my work
+## `> run` · Explore my work
 
 | Project | What you can try |
 | --- | --- |
+| **Grokipedia Security Auditor** | [Browse the source](https://github.com/GmMars1/grokipedia-security-auditor) to review the Bash checksum verifier and security audit configuration. |
 | **Agent Armor** | [Run the demo](https://gmmars1.me/demos.html#agent-armor) to see an agent action allowed or blocked by a sample policy. |
 | **MarsRAG** | [Run the demo](https://gmmars1.me/demos.html#marsrag) to compare a sample answer with its source. |
 | **Missed-call recovery** | [Run the demo](https://gmmars1.me/demos.html#missed-call) to generate a sample follow-up without sending a message. |
 
-These browser demos use fictional data and do not connect to live services.
+Agent Armor, MarsRAG, and missed-call recovery use fictional data in the browser demos.
 
 ## `> connect` · Let’s build
 
