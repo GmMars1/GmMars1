@@ -1,29 +1,31 @@
-<img src="assets/profile-matrix.svg" alt="Tony Anglin — Python, defensive AI, automation" width="840">
+<img src="assets/profile-matrix.svg" alt="Green terminal banner: Tony Anglin, Python programmer and software developer" width="840">
 
 # Tony Anglin
 
-**Developer and CIS student. Python is my primary language.**
+**Python programmer · Software developer · CIS student**
 
-I study Computer Information Systems at Lake Michigan College and build projects through GmMars Solutions. I bring 10 years of enterprise IT experience across systems, networking, support, and automation. I’m continuing to learn by building and testing Python tools, retrieval systems, and defensive AI workflows.
+Python is my primary language. I build automation tools, API integrations, and defensive AI prototypes while studying Computer Information Systems at Lake Michigan College. I bring a background in enterprise IT, systems, and networking, and I’m continuing to learn by writing, testing, and documenting software.
 
-[View my portfolio at gmmars1.me](https://gmmars1.me) · [Browse public repositories](https://github.com/GmMars1?tab=repositories)
+**Open to developer roles, project work, and open-source collaboration.**
 
-## `> focus` · What I build and study
+[Portfolio and contact](https://gmmars1.me/) · [Demo lab](https://gmmars1.me/demos.html) · [Public repositories](https://github.com/GmMars1?tab=repositories)
 
-- **Python automation and integrations** — connect APIs, automate repetitive workflows, and add tests and logging.
-- **AI and document retrieval** — build retrieval prototypes with traceable sources and human review.
-- **Defensive AI validation** — test tool permissions, approval gates, and audit logs using synthetic data.
+## `> build` · What I work on
 
-## `> projects` · Proof of work
+- **Python development:** write scripts, integrate APIs, and add tests and logging.
+- **Retrieval and automation:** build workflows that make results easy to check.
+- **Defensive AI:** test what agents can and cannot do using synthetic inputs.
 
-| Project | What you can review |
+## `> run` · Try my work
+
+| Project | What you can try |
 | --- | --- |
-| **Agent Armor** | [Sample gateway validation report](gateway-demo/leak-check-sample-report-gateway-demo-2026-11-26.md) and [audit log](gateway-demo/audit_log.jsonl). The November 25, 2026 sandbox run recorded allowed and denied tool calls using synthetic fixtures. |
-| **Grokipedia Security Auditor** | [Public repository](https://github.com/GmMars1/grokipedia-security-auditor) with a verification script, SHA-256 checksums, and framework-specific checks. |
-| **MarsRAG** | Python prototype for evidence review and approval. The November 25, 2026 test record reports five passing acceptance checks for approval, rejection, payload integrity, and failure logging. |
+| **Agent Armor** | [Run the demo](https://gmmars1.me/demos.html#agent-armor) to see an agent action allowed or blocked by a sample policy. |
+| **MarsRAG** | [Run the demo](https://gmmars1.me/demos.html#marsrag) to compare a sample answer with its source. |
+| **Missed-call recovery** | [Run the demo](https://gmmars1.me/demos.html#missed-call) to generate a sample follow-up without sending a message. |
 
-## `> connect` · Project work and collaboration
+These browser demos use fictional data and do not connect to live services.
 
-I’m open to project work and open-source collaboration. If you have something in mind, tell me what you’re building and where I can help.
+## `> connect` · Let’s build
 
-[Portfolio and contact](https://gmmars1.me)
+If you’re hiring, building a Python project, or looking for a contributor, [get in touch](https://gmmars1.me/#contact). Tell me what you’re building and where I can help.
