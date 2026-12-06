@@ -4,7 +4,7 @@ GmMars Solutions builds and security-tests AI agent systems: evidence-gated retr
 
 ## Start here
 
-GMMARS Ops is the dashboard maintained in this account. Its account lookup reads public data from GitHub's API. The dashboard also includes optional adapters for MarsRAG and [Blackbird](https://github.com/p1ngul1n0/blackbird), the upstream open-source OSINT project.
+GMMARS Ops is the dashboard maintained in this account. Its account lookup reads public data from GitHub's API. The dashboard also includes optional adapters for MarsRAG and [Blackbird](https://github.com/antoniaci/blackbird), the upstream open-source OSINT project.
 
 **How to read this page:** every claim below is separated into *built & tested*, *measured*, and *designed*, and labeled by how it's known — **Verified** (checked directly, date given), **On record** (receipts on file from the dated session), or **Repo-stated** (the repository's own figures). Anything that couldn't be labeled was cut, not softened.
 
