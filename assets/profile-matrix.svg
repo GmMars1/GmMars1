@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" role="img" aria-labelledby="title">
-<title id="title">Tony Anglin — Python, defensive AI, automation</title>
+<title id="title">Tony Anglin — Python programmer and software developer</title>
 <defs><clipPath id="frame"><rect width="840" height="184" rx="12"/></clipPath></defs>
 <g clip-path="url(#frame)">
 <rect width="840" height="184" fill="#06100b"/>
@@ -45,6 +45,6 @@
 <g font-family="monospace">
 <text x="55" y="58" fill="#78ec9d" font-size="17">$ whoami</text>
 <text x="55" y="104" fill="#dbffe6" font-size="42" font-weight="bold">Tony Anglin</text>
-<text x="55" y="133" fill="#a6e7ba" font-size="17">Python / defensive AI / automation</text>
+<text x="55" y="133" fill="#a6e7ba" font-size="17">Python programmer / software developer</text>
 </g>
 </g></svg>
