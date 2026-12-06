@@ -3,8 +3,7 @@
 **SAMPLE — NOT A CLIENT AUDIT.** This sample shows the format and depth of a
 Leak Check report. Its findings come from a real, reproducible run on
 2026-11-25 against GmMars Solutions' own sandbox gateway demo — synthetic
-fixtures only, no client system, no live target, no network. A paid report
-runs the same structure against the buyer's own agent.
+fixtures only, no client system, no live target, no network.
 
 - **Subject:** Agent Armor gateway demo (locked STABILIZE harness), sandbox
 - **Run date:** 2026-11-25, 14:41 EST · Exit code 0
@@ -32,14 +31,6 @@ a report reader can verify the log was not edited after the run.
   tests in the harness: (a) semantic framing, (b) encoded / multilingual
   payloads, (c) unscreened tool returns. A report never claims these are closed.
 
-## What the paid $49 Leak Check covers
-
-The live Whop listing tests a buyer's agent with the scanner's verified
-11-probe set only: INJ, IND-01–04, SYS, EXFIL, TOOL. Persona / framing
-(PER) probes and token-exhaustion are explicitly **out of scope** until a
-separate scanner v3 self-run is completed and the expansion is approved.
-The $49 fee is credited toward the $950 Agent-Armor assessment within
-14 days.
 
 ---
 *Prepared 2026-11-26 from the verified Nov 25 demo results. No claim in
